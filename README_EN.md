@@ -1,7 +1,7 @@
-# Skip Overseas Signups & Big Prepayments — AionXe: Web Chat from `¥28.8/mo` · Pay-As-You-Go API Gateway
+# AionXe — Unified Frontier AI Platform: API from `0.08×` Rate · Web Chat from `¥28.8/mo`
 
 <p align="center">
-  <img src="./assets/banner.jpg" alt="AionXe — Monthly Web Chat Subscriptions & Multi-Model AI API Gateway" width="100%" />
+  <img src="./assets/banner.jpg" alt="AionXe — Enterprise Multi-Model AI API Gateway & Web Chat Platform" width="100%" />
 </p>
 
 <p align="center">
@@ -9,84 +9,88 @@
 </p>
 
 <p align="center">
+  <a href="https://api.aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/API%20Gateway-From%200.08×%20Rate-10b981?style=for-the-badge" alt="API from 0.08x" /></a>
   <a href="https://aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/Web%20Chat%20Plans-¥28.8%2Fmo+-2563eb?style=for-the-badge" alt="AIONXE CHAT" /></a>
-  <a href="https://api.aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/API%20Gateway-Pay%20As%20You%20Go-10b981?style=for-the-badge" alt="AionXe API Gateway" /></a>
   <a href="https://api.aionxe.com/en/guide#contact"><img src="https://img.shields.io/badge/New%20Users-Free%20Trial%20Credits-f59e0b?style=for-the-badge" alt="Trial Credits" /></a>
   <a href="https://api.aionxe.com/docs/"><img src="https://img.shields.io/badge/API%20Docs-3%20Protocols-6366f1?style=for-the-badge" alt="API Docs" /></a>
 </p>
 
 <p align="center">
-  <strong>We're a growing platform — no hype, no fake numbers. Just one promise: claim free trial credits to test your real workflow first, then pay as you go only when you're happy.</strong>
+  <strong>The same GPT · Claude · Gemini · DeepSeek at dramatically lower rates — instant Alipay top-up, flexible pay-as-you-go billing.</strong><br/>
+  One <code>sk-</code> API key seamlessly powers <strong>Cursor · Claude Code · Codex CLI · Cherry Studio</strong> and production applications.
 </p>
 
 ---
 
-## Step 1: Pick the Right Product in 1 Second (Two Separate Platforms)
+## Why Developers & Teams Choose AionXe
+
+| Advantage | Real Value You Get |
+| :--- | :--- |
+| **Exceptional Pricing** | `¥1 = $1` base quota unit × group multipliers as low as **`0.08×`**; **GPT from 0.08× (save 92%+)**, **DeepSeek official relay 0.10×**, **Claude from 0.18× (save 82%+)** |
+| **Two Flexible Modes** | Developer pay-as-you-go API on **`api.aionxe.com`**; ready-to-use browser chat on **`aionxe.com`** (from `¥28.8/mo`, ~30% off Dual Flagship bundle) |
+| **Pay As You Go** | Top up only what you need with **instant Alipay settlement** and zero forced annual lock-ins; free trial credits available to test speed and quality first |
+| **Multi-Tier Routing** | From high-value economy pools to **Enterprise Dedicated Full-Strength Lines (~3s TTFT, stable, auto-verified intelligence)** |
+| **3 Native Protocols** | Native **OpenAI / Claude / Gemini** compatibility plus async media APIs — migrate by changing one Base URL |
+| **Transparent Controls** | Per-request token logs, per-token quota caps, model/IP allowlists, 2FA, and Passkey login |
+
+---
+
+## Two Independent Products — Pick in 1 Second
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 Product 1: Monthly Web Chat Subscriptions</h3>
-      <p><strong>Site: <a href="https://aionxe.com/?utm_source=github">aionxe.com</a> (AIONXE CHAT)</strong></p>
+      <h3>⚡ Developer API Gateway (AionXeRelay / 星澜算枢)</h3>
+      <p><strong>Site: <a href="https://api.aionxe.com/?utm_source=github">api.aionxe.com</a></strong></p>
       <ul>
-        <li><strong>Best for</strong>: Everyday writing, learning, and office chat — <strong>zero API key or client setup</strong></li>
-        <li><strong>Pricing</strong>: Flat monthly plans <strong>¥28.8 – ¥63 / mo</strong> (~30% off with Dual Flagship bundle)</li>
-        <li><strong>How it works</strong>: Open <code>/chat</code> in your browser; 16 interface languages & dark/light mode</li>
-        <li><strong>Note</strong>: Text chat only; file & image attachments are not yet supported</li>
-      </ul>
-      <p><a href="https://aionxe.com/?utm_source=github"><strong>👉 View plans on aionxe.com</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Product 2: Developer API Gateway</h3>
-      <p><strong>Site: <a href="https://api.aionxe.com/?utm_source=github">api.aionxe.com</a> (AionXeRelay / 星澜算枢)</strong></p>
-      <ul>
-        <li><strong>Best for</strong>: Developers, <strong>Cursor / Claude Code / Cherry Studio</strong> users & teams</li>
-        <li><strong>Pricing</strong>: <strong>Pay-as-you-go</strong> (token-based / per-request / tiered — no large prepayments)</li>
-        <li><strong>How it works</strong>: One <code>sk-</code> key with native OpenAI / Claude / Gemini protocols</li>
-        <li><strong>Scope</strong>: Chat, reasoning, coding, plus async image / video / audio APIs</li>
+        <li><strong>Best for</strong>: <strong>Cursor / Claude Code / Codex CLI / Cherry Studio</strong>, AI agents & production backends</li>
+        <li><strong>Pricing</strong>: <code>¥1 = $1</code> base quota × <strong><code>0.08× – 1×</code> group multiplier</strong>, instant Alipay top-up</li>
+        <li><strong>Capabilities</strong>: OpenAI / Claude / Gemini protocols + async image / video / audio APIs</li>
       </ul>
       <p><a href="https://api.aionxe.com/?utm_source=github"><strong>👉 Start on api.aionxe.com</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💬 Monthly Web Chat Subscriptions (AIONXE CHAT)</h3>
+      <p><strong>Site: <a href="https://aionxe.com/?utm_source=github">aionxe.com</a></strong></p>
+      <ul>
+        <li><strong>Best for</strong>: Office work, writing, study, daily chat — <strong>zero setup, open browser and chat</strong></li>
+        <li><strong>Pricing</strong>: GPT Plus <strong>¥28.8/mo+</strong> · Claude Pro <strong>¥28.8/mo+</strong> · Dual Flagship <strong>¥38.5/mo+</strong></li>
+        <li><strong>Experience</strong>: 16 UI languages & dark/light mode (text chat only; file/image attachments not yet supported)</li>
+      </ul>
+      <p><a href="https://aionxe.com/?utm_source=github"><strong>👉 Subscribe on aionxe.com</strong></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Our Honest New-Platform Policy
+## Live Pricing & Group Multipliers (`api.aionxe.com`)
 
-The first question any developer asks about a newer platform is: **"What if I top up too much and it disappears?"**  
-We get it — and we won't make up fake user counts. Here are 4 concrete ways we lower your risk:
+> Billed using **`¥1 = $1` base quota × group multiplier** (subject to live display inside the `api.aionxe.com` console):
 
-| Your Concern | Our Straightforward Approach |
-| :--- | :--- |
-| **Afraid it won't work well** | **Test before paying**: Register and message WeChat/QQ below for a free trial credit code. Test directly in Cursor / Claude Code / Cherry Studio first. |
-| **Afraid of big prepayments** | **Pay as you go**: No forced annual plans or large deposits. We recommend **small, on-demand top-ups** to minimize risk. |
-| **Afraid of hidden fees** | **Per-request logs**: Every API call logs the model, token count, and exact deduction in real time under Usage Logs. |
-| **Afraid of leaked keys** | **Fine-grained controls**: Per-token quota caps, model allowlists, IP allowlists, 2FA (TOTP), and Passkey login. |
+| Model Family | Recommended Group | Multiplier | Cost vs. Official Rate | Highlights & Best Use |
+| :--- | :--- | :---: | :---: | :--- |
+| **GPT Series** | Economy Promo | **`0.08×`** | **Save 92%** (~**1/12.5** of official) | Ultra-low cost for high-frequency testing & batch workloads |
+| **GPT Series** | Value Pool | **`0.15×`** | **Save 85%** (~**1/6.6** of official) | Full-intelligence value route for daily coding & chat |
+| **GPT Series** | High-IQ Pool | **`0.30×`** | **Save 70%** (~**1/3.3** of official) | Stable high-intelligence routing for complex reasoning |
+| **GPT Series** | MAX Full-Strength | **`1.00×`** | **`¥1 = $1` quota** | Ultra official-grade channels for production reliability |
+| **Claude Series** | Economy Self-Hosted | **`0.18×`** | **Save 82%** (~**1/5.5** of official) | Best value for heavy coding & long-context tasks |
+| **Claude Series** | High-IQ Hybrid | **`0.30×` – `0.40×`** | **Save 60% – 70%** | Balanced stability for daily Cursor / Claude Code |
+| **Claude Series** | Enterprise HA | **`0.50×` – `0.60×`** | **Save 40% – 50%** | Enterprise-grade uptime for continuous team dev |
+| **Claude Series** | Enterprise Dedicated | **`2.00×`** | On-demand tier | **~3s TTFT · zero degradation · auto-verified** |
+| **DeepSeek** | Official Relay | **`0.10×`** | **Save 90%** (~**1/10** of official) | Full-strength DeepSeek for low-cost batch reasoning |
 
----
+### Separate Product: `aionxe.com` Monthly Web Chat Plans
 
-## Pricing (Honest & Up-to-Date)
-
-### 1. `aionxe.com` Monthly Web Chat Plans (Flat Monthly Rate)
-
-| Plan Series | Tier & Price | Included Quota (subject to live site) | Notes |
+| Plan Series | Tier & Monthly Price | Included Quota (subject to live site) | Notes |
 | :--- | :--- | :--- | :--- |
-| **GPT Plus** | Plus **¥28.8 / mo** | GPT-4o (40 times / 3h), GPT-5.6 (20 times / 3h) | File/image attachments not yet supported |
-| **GPT Plus** | Max **¥48.8 / mo** | GPT-4o (80 times / 3h), GPT-5.6 (40 times / 3h) | File/image attachments not yet supported |
-| **Claude Pro** | Pro **¥28.8 / mo** | Claude 3.5 Sonnet (45 times / 5h), Claude 4.8 (20 times / 5h) | File/image attachments not yet supported |
-| **Claude Pro** | Max **¥50 / mo** | Claude 3.5 Sonnet (100 times / 5h), Claude 4.8 (40 times / 5h) | File/image attachments not yet supported |
-| **Dual Flagship** | Pro Bundle **¥38.5 / mo** | All GPT Plus (Plus) + Claude Pro (Pro) benefits | ~30% off — best value |
-| **Dual Flagship** | Max Bundle **¥63 / mo** | All GPT Plus (Max) + Claude Pro (Max) benefits | ~30% off — heavy users |
-
-### 2. `api.aionxe.com` API Gateway Billing
-- Supports transparent **token-based, per-request, and tiered billing** — pay only for what you use with small on-demand top-ups.
-- To keep pricing accurate and synced with live channels, **live model group rates are viewed after signing in to [api.aionxe.com](https://api.aionxe.com/?utm_source=github) in Model Plaza (`/pricing`)** (no stale hardcoded quotes).
-- **Recommended test flow**: Sign up → claim free trial credit code → run 10 minutes of real requests → check exact cost in Usage Logs → top up only what you need.
+| **GPT Plus** | Plus **¥28.8/mo** · Max **¥48.8/mo** | GPT-4o (40/80 per 3h), GPT-5.6 (20/40 per 3h) | File/image attachments not yet supported |
+| **Claude Pro** | Pro **¥28.8/mo** · Max **¥50/mo** | Claude 3.5 Sonnet (45/100 per 5h), Claude 4.8 (20/40 per 5h) | File/image attachments not yet supported |
+| **Dual Flagship** | Pro **¥38.5/mo** · Max **¥63/mo** | Includes all **GPT + Claude** benefits | **~30% off — best value** |
 
 ---
 
-## `api.aionxe.com` Architecture
+## Unified Routing Architecture
 
 ```mermaid
 flowchart LR
@@ -99,10 +103,10 @@ flowchart LR
   subgraph Gateway["AionXeRelay API Gateway (api.aionxe.com)"]
     G1["Unified sk- Auth · Quotas · Allowlists"]
     G2["3 Protocols: OpenAI / Claude / Gemini"]
-    G3["Real-Time Logs & Billing"]
+    G3["Multi-Tier Routing · Real-Time Logs"]
   end
 
-  subgraph Models["Model Ecosystem"]
+  subgraph Models["Frontier Model Ecosystem"]
     M1["OpenAI (GPT / o-series)"]
     M2["Anthropic (Claude)"]
     M3["Google (Gemini)"]
@@ -115,12 +119,12 @@ flowchart LR
 
 ---
 
-## 30-Second Quick Start (`api.aionxe.com`)
+## 30-Second Quick Start
 
 1. **Sign up**: [https://api.aionxe.com](https://api.aionxe.com/?utm_source=github) (email / OAuth / Passkey).
-2. **Claim trial credits**: Contact WeChat/QQ below for a free trial code and redeem it in Wallet.
-3. **Create a key**: Go to **API Tokens → Add**, pick a group, and set quota/allowlist limits as needed.
-4. **Use the right Base URL (avoid `404`)**:
+2. **Claim trial credits / Alipay top-up**: Contact support below for a free trial credit code, or top up instantly via Alipay on demand.
+3. **Create an `sk-` key**: Go to **API Tokens → Add**, select your preferred economy or full-strength group, and set quotas/allowlists as needed.
+4. **Use the exact Base URL (avoid `404`)**:
 
 | Scenario / Tool | Base URL | Rule |
 | :--- | :--- | :--- |
@@ -128,7 +132,7 @@ flowchart LR
 | **Claude Code / Anthropic native SDK** | `https://api.aionxe.com` | **Do NOT add** `/v1` |
 | **Gemini CLI / Google native SDK** | `https://api.aionxe.com` | **Do NOT add** `/v1` or `/v1beta` |
 
-### Copy-Paste Examples
+### Code Examples
 
 **cURL**
 ```bash
@@ -165,30 +169,25 @@ claude
 ## FAQ
 
 <details>
-<summary><strong>1. You're a newer platform — how do I protect my balance?</strong></summary>
-We're honest about being a growing platform. That's why we never push large deposits or annual lock-ins — <strong>top up small amounts on demand</strong> after testing your real workflow with free trial credits.
+<summary><strong>1. What payment methods are supported? Are large prepayments required?</strong></summary>
+<strong>Instant Alipay top-up</strong> is supported with zero forced deposits or annual lock-ins — <strong>pay strictly as you go</strong>. New users can also claim free trial credits to test speed and quality first.
 </details>
 
 <details>
-<summary><strong>2. Are accounts shared between <code>aionxe.com</code> and <code>api.aionxe.com</code>?</strong></summary>
-No. <code>aionxe.com</code> is monthly web chat subscriptions (¥28.8–¥63/mo), while <code>api.aionxe.com</code> is a pay-as-you-go developer API gateway. Accounts and balances are separate.
+<summary><strong>2. What is the difference between <code>aionxe.com</code> and <code>api.aionxe.com</code>?</strong></summary>
+They are two independent products with separate accounts and billing: <code>aionxe.com</code> offers ready-to-use monthly web chat plans (¥28.8–¥63/mo); <code>api.aionxe.com</code> is a pay-as-you-go API gateway for developers and coding tools.
 </details>
 
 <details>
-<summary><strong>3. Does <code>aionxe.com</code> support file or image uploads?</strong></summary>
-Not currently. File and image attachments are not yet supported on the web subscription site; for richer client and model flexibility, use <code>api.aionxe.com</code> with Cherry Studio or Cursor.
-</details>
-
-<details>
-<summary><strong>4. Why do I get a 404 error after setup?</strong></summary>
-90% of the time it's a trailing <code>/v1</code> mismatch: OpenAI-compatible tools use <code>https://api.aionxe.com/v1</code>; Claude Code and Gemini CLI use <code>https://api.aionxe.com</code> (no <code>/v1</code>).
+<summary><strong>3. Why am I getting a 404 error after configuration?</strong></summary>
+Most 404 errors come from a trailing <code>/v1</code> mismatch: OpenAI-compatible tools use <code>https://api.aionxe.com/v1</code>; Claude Code and Gemini CLI use <code>https://api.aionxe.com</code> (no <code>/v1</code>). See the official docs for more troubleshooting.
 </details>
 
 ---
 
-## Trial Credits & Full Documentation
+## Free Trial Credits & Documentation
 
-- 🎁 **Free Trial Credits & Setup Help**: [api.aionxe.com/en/guide#contact](https://api.aionxe.com/en/guide#contact)
+- 🎁 **Trial Credits & Support**: [api.aionxe.com/en/guide#contact](https://api.aionxe.com/en/guide#contact)
   - **WeChat**: `AIONXE_COM` ｜ **QQ**: `3543526085`
 - 📖 **Full Official Docs**: [api.aionxe.com/docs/](https://api.aionxe.com/docs/)
 - **Brand Identifiers**: `AionXeRelay` / `星澜算枢` / `AionXeAPI指南`
