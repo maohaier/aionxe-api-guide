@@ -1,7 +1,7 @@
-# AionXe API 聚合网关 — 多模型统一接入平台（星澜算枢 / `api.aionxe.com` & `aionxe.com`）
+# AionXe 双产品使用指南：网页对话订阅（`aionxe.com`）与 API 聚合网关（`api.aionxe.com`）
 
 <p align="center">
-  <img src="./assets/banner.jpg" alt="AionXe 星澜算枢 — 多模型 AI 接口聚合网关" width="100%" />
+  <img src="./assets/banner.jpg" alt="AionXe — 网页对话订阅与多模型 API 聚合网关" width="100%" />
 </p>
 
 <p align="center">
@@ -9,114 +9,112 @@
 </p>
 
 <p align="center">
-  <a href="https://api.aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/控制台-api.aionxe.com-10b981?style=for-the-badge" alt="控制台" /></a>
-  <a href="https://api.aionxe.com/guide"><img src="https://img.shields.io/badge/官方指南-星澜算枢-0f172a?style=for-the-badge" alt="官方指南" /></a>
-  <a href="https://api.aionxe.com/pricing?utm_source=github"><img src="https://img.shields.io/badge/模型广场-公开透明定价-2563eb?style=for-the-badge" alt="公开定价" /></a>
+  <a href="https://aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/网页对话订阅-aionxe.com-2563eb?style=for-the-badge" alt="AIONXE CHAT" /></a>
+  <a href="https://api.aionxe.com/?utm_source=github"><img src="https://img.shields.io/badge/开发者API网关-api.aionxe.com-10b981?style=for-the-badge" alt="AionXe API Gateway" /></a>
+  <a href="https://api.aionxe.com/guide"><img src="https://img.shields.io/badge/官方指南-星澜算枢-0f172a?style=for-the-badge" alt="星澜算枢" /></a>
   <a href="https://api.aionxe.com/docs/"><img src="https://img.shields.io/badge/开发文档-三协议接入-6366f1?style=for-the-badge" alt="开发文档" /></a>
 </p>
 
 <p align="center">
-  <strong>一个账号，一把 <code>sk-</code> 密钥，原生打通 OpenAI · Claude · Gemini · DeepSeek 全系能力。</strong><br/>
-  面向 AI 编程工具、桌面效率客户端、多模态创作与团队生产应用的一站式接口网关。
+  <strong>先选对产品，再开始使用：我们提供两款完全独立的 AI 产品，分别面向「日常网页对话用户」与「开发者 / 编程工具用户」。</strong>
 </p>
 
 ---
 
-## 为什么选择 AionXe，而不是分别折腾多家平台？
+## 一眼分清两个产品（不要选错）
 
-| 对比维度 | 分散注册多家官方平台 | **AionXe 星澜算枢（`api.aionxe.com`）** |
+| 对比维度 | **产品一：`aionxe.com`（AIONXE CHAT）** | **产品二：`api.aionxe.com`（星澜算枢 API 网关）** |
 | :--- | :--- | :--- |
-| **账号与密钥** | 多套账号、多张账单、多把密钥反复切换 | **一个账号、一把 `sk-` 密钥** 统一调用主流模型 |
-| **协议兼容性** | 不同厂商接口格式各异，换模型要改代码 | **原生兼容 OpenAI / Claude / Gemini 三协议**，改地址即切 |
-| **成本透明度** | 账单分散难对账，容易超额扣费 | **模型广场公开单价 + 使用日志逐笔核对 Token** |
-| **安全与风控** | 密钥外泄即失控，难限制单项目用量 | **令牌限额、模型/IP 白名单、2FA 与 Passkey 登录** |
-| **多模态能力** | 对话、绘图、视频、音乐需分别对接接口 | **统一网关支持文本、推理与音视频异步任务** |
-| **试错成本** | 门槛高，先绑卡/充值才能跑通 | **内置网页游乐场零代码测试 + 新用户免费体验金** |
+| **一句话定位** | **开箱即用的网页版 AI 对话包月订阅** | **面向开发者与工具的多模型 API 聚合网关** |
+| **适合人群** | 办公、写作、学习、日常提问，**不想折腾配置**的用户 | 开发者、**Cursor / Claude Code / Cherry Studio** 用户与研发团队 |
+| **使用方式** | 浏览器打开即聊（`/chat`），支持 16 种界面语言与深浅色主题 | 创建 `sk-` 密钥，填入客户端、CLI 或代码 SDK 调用 |
+| **计费方式** | **包月固定价（¥28.8–¥63/月）**，按 3 小时 / 5 小时次数额度使用 | **按量 / 按次 / 动态分档计费**，用多少扣多少，日志逐笔可查 |
+| **能力范围** | 网页纯文本对话（GPT / Claude 系列；**暂不支持文件与图片附件**） | 原生兼容 OpenAI / Claude / Gemini 三协议 + 绘图/视频/音乐异步任务 |
+| **直达入口** | 👉 [aionxe.com](https://aionxe.com/?utm_source=github) | 👉 [api.aionxe.com](https://api.aionxe.com/?utm_source=github) |
 
 ---
 
-## 具体能做什么？（核心场景与产品力）
+## 产品一：`aionxe.com` — AIONXE CHAT（网页对话包月订阅版）
 
+如果你只是想**打开浏览器就直接用上 GPT 和 Claude 对话**，不想申请海外账号、不想折腾 API Key 或客户端配置，直接选 **`aionxe.com`**：
+
+- **零配置即开即用**：注册登录后进入 `/chat` 即可对话，支持 16 种语言切换与深浅色主题。
+- **套餐价格透明（包月固定费用）**：
+
+| 套餐系列 | 档位与月费 | 包含额度（以官网实时展示为准） | 备注 |
+| :--- | :--- | :--- | :--- |
+| **GPT Plus** | Plus **¥28.8 / 月** | GPT-4o（40 次 / 3h）、GPT-5.6（20 次 / 3h） | 暂不支持文件与图片附件 |
+| **GPT Plus** | Max **¥48.8 / 月** | GPT-4o（80 次 / 3h）、GPT-5.6（40 次 / 3h） | 暂不支持文件与图片附件 |
+| **Claude Pro** | Pro **¥28.8 / 月** | Claude 3.5 Sonnet（45 次 / 5h）、Claude 4.8（20 次 / 5h） | 暂不支持文件与图片附件 |
+| **Claude Pro** | Max **¥50 / 月** | Claude 3.5 Sonnet（100 次 / 5h）、Claude 4.8（40 次 / 5h） | 暂不支持文件与图片附件 |
+| **Dual Flagship 双旗舰** | Pro 合集 **¥38.5 / 月** | 同时包含 **GPT Plus (Plus) + Claude Pro (Pro)** 全部权益 | 约 7 折，性价比最高 |
+| **Dual Flagship 双旗舰** | Max 合集 **¥63 / 月** | 同时包含 **GPT Plus (Max) + Claude Pro (Max)** 全部权益 | 约 7 折，高频重度首选 |
+
+> 立即前往：[https://aionxe.com](https://aionxe.com/?utm_source=github)
+
+---
+
+## 产品二：`api.aionxe.com` — 星澜算枢（开发者多模型 API 聚合网关）
+
+如果你需要在 **Cursor、Claude Code、Codex CLI、Gemini CLI、Cherry Studio、ChatBox** 或自己的代码/产品里调用大模型 API，或者希望按真实用量弹性付费、需要多模态异步接口，请使用 **`api.aionxe.com`**：
+
+### 核心能力与产品力
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>💻 AI 编程与 Agent 工作流</h3>
-      原生适配 <strong>Cursor</strong>、<strong>Claude Code</strong>、<strong>Codex CLI</strong>、<strong>Gemini CLI</strong>、<strong>Cline</strong>、<strong>Roo Code</strong>。写代码、重构、排查 Bug 时可在顶级推理模型与高性价比快模型间自由切换，无需反复改环境配置。
+      原生适配 <strong>Cursor</strong>、<strong>Claude Code</strong>、<strong>Codex CLI</strong>、<strong>Gemini CLI</strong>、<strong>Cline</strong>、<strong>Roo Code</strong>。一行 Base URL 接入，自由切换顶级推理模型与高性价比快模型。
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ 桌面客户端与日常办公</h3>
-      开箱兼容 <strong>Cherry Studio</strong>、<strong>ChatBox</strong>、<strong>NextChat</strong>、<strong>LobeChat</strong>。注册后无需写一行代码，直接打开控制台「聊天 → 游乐场」即可对比不同模型的回答质量与响应速度。
+      <h3>🔌 三协议原生兼容</h3>
+      同时支持 <strong>OpenAI（Chat / Responses）</strong>、<strong>Claude Messages</strong>、<strong>Gemini v1beta</strong>，几乎零代码改动迁移现有项目。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎨 多模态创作与异步任务</h3>
-      除文本对话与长上下文推理外，还支持<strong>绘图、视频、音乐</strong>等异步任务接口，提供统一的提交、状态查询与用量统计能力，方便快速构建 AI 内容与创意工具。
+      <h3>🎨 多模态与异步任务</h3>
+      除文本对话与推理外，支持<strong>绘图、视频、音乐</strong>等异步任务接口与实时状态查询；控制台内置「聊天 → 游乐场」可零代码测试。
     </td>
     <td width="50%" valign="top">
-      <h3>🏢 团队协作与生产级应用</h3>
-      支持按项目/成员独立发放 <code>sk-</code> 令牌，精细配置<strong>额度上限、分组权限、模型白名单与 IP 白名单</strong>；配合按量、按次与动态分档计费，成本清晰可控、审计有据。
+      <h3>🛡️ 透明计费与安全治理</h3>
+      「模型广场」公开单价，「使用日志」逐笔核对 Token 与扣费；支持令牌额度上限、模型/IP 白名单、2FA 与 Passkey。
     </td>
   </tr>
 </table>
 
----
-
-## 工作原理一览
+### API 网关架构一览
 
 ```mermaid
 flowchart LR
-  subgraph Clients["你的客户端与应用"]
-    C1["Cursor / Cline / Claude Code"]
+  subgraph Clients["客户端与研发工具"]
+    C1["Cursor / Claude Code / Cline"]
     C2["Cherry Studio / ChatBox"]
     C3["Python / Node.js / cURL"]
-    C4["网页游乐场（零代码）"]
+    C4["控制台游乐场"]
   end
 
-  subgraph Gateway["AionXe 星澜算枢网关 (api.aionxe.com)"]
-    G1["统一鉴权与风控<br/>(sk- 密钥 · 限额 · 白名单)"]
-    G2["三协议原生适配<br/>OpenAI · Claude · Gemini"]
-    G3["实时日志与透明计费"]
+  subgraph Gateway["星澜算枢 API 网关 (api.aionxe.com)"]
+    G1["统一 sk- 鉴权 · 限额 · 白名单"]
+    G2["三协议适配：OpenAI / Claude / Gemini"]
+    G3["实时日志与按量透明计费"]
   end
 
-  subgraph Models["主流模型生态"]
+  subgraph Models["模型生态"]
     M1["OpenAI（GPT / o 系列）"]
     M2["Anthropic（Claude）"]
     M3["Google（Gemini）"]
-    M4["DeepSeek 与多模态"]
+    M4["DeepSeek / 绘图 / 音视频"]
   end
 
-  C1 --> G1
-  C2 --> G1
-  C3 --> G1
-  C4 --> G1
-  G1 --> G2 --> M1 & M2 & M3 & M4
+  C1 & C2 & C3 & C4 --> G1 --> G2 --> M1 & M2 & M3 & M4
   G2 --> G3
 ```
 
----
-
-## 平台入口导航
-
-| 入口 | 地址 | 用途说明 |
-| :--- | :--- | :--- |
-| **AionXe 主站** | [aionxe.com](https://aionxe.com) | 产品门户与服务总入口 |
-| **API 聚合网关控制台** | [api.aionxe.com](https://api.aionxe.com/?utm_source=github) | 注册登录、创建 `sk-` 令牌、网页游乐场、用量日志与充值 |
-| **官方系统简介（中文）** | [api.aionxe.com/guide](https://api.aionxe.com/guide) | 星澜算枢 — 产品能力全景、价格说明与新用户测试额度 |
-| **Official Guide（English）** | [api.aionxe.com/en/guide](https://api.aionxe.com/en/guide) | AionXeRelay — Unified AI API Gateway Guide |
-| **模型广场与透明价格** | [api.aionxe.com/pricing](https://api.aionxe.com/pricing?utm_source=github) | 公开查看各模型分组单价与计费方式 |
-| **完整开发者文档** | [api.aionxe.com/docs/](https://api.aionxe.com/docs/) | 协议规范、客户端教程、状态码表与安全配置 |
-
----
-
-## 1 分钟跑通（4 步极简上手）
-
-1. **注册登录**：访问 [api.aionxe.com](https://api.aionxe.com/?utm_source=github)（支持邮箱注册、第三方快捷登录与 Passkey）。
-2. **先测试再充值**：打开「聊天 → 游乐场」零代码体验，或在下方联系客服领取**新用户测试体验金兑换码**。
-3. **创建密钥**：进入「API 令牌 → 添加」，选择对应分组，按需设置额度上限、模型或 IP 白名单。
-4. **填入 Base URL 开用**：严格对照下表填写地址，避免因 `/v1` 后缀差异出现 `404`。
-
-### Base URL 防 `404` 对照表（必看）
+### 1 分钟接入 `api.aionxe.com`（4 步）
+1. **注册登录**：[https://api.aionxe.com](https://api.aionxe.com/?utm_source=github)（支持邮箱、第三方快捷登录与 Passkey）。
+2. **先测试再充值**：可在「聊天 → 游乐场」体验，或在下方联系客服领取**新用户测试体验金兑换码**。
+3. **创建 `sk-` 令牌**：进入「API 令牌 → 添加」，选择分组并按需配置限额与白名单。
+4. **按表填写 Base URL（避免 `404`）**：
 
 | 接入场景 / 工具 | Base URL（接口地址） | 填写规则 |
 | :--- | :--- | :--- |
@@ -124,7 +122,7 @@ flowchart LR
 | **Claude Code / Anthropic 原生 SDK** | `https://api.aionxe.com` | **不要加** `/v1` |
 | **Gemini CLI / Google 原生 SDK** | `https://api.aionxe.com` | **不要加** `/v1` 或 `/v1beta` |
 
-### 即复制即用代码示例
+### 代码调用示例
 
 **cURL**
 ```bash
@@ -150,22 +148,6 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-**Node.js（`openai` SDK）**
-```javascript
-import OpenAI from "openai";
-
-const client = new OpenAI({
-  apiKey: "sk-你的密钥",
-  baseURL: "https://api.aionxe.com/v1",
-});
-
-const resp = await client.chat.completions.create({
-  model: "gpt-4o-mini",
-  messages: [{ role: "user", content: "你好，测试连通性" }],
-});
-console.log(resp.choices[0].message.content);
-```
-
 **Claude Code**
 ```bash
 export ANTHROPIC_BASE_URL="https://api.aionxe.com"
@@ -178,32 +160,37 @@ claude
 ## 常见问题（FAQ）
 
 <details>
-<summary><strong>1. 可以先免费测试效果，再决定是否充值吗？</strong></summary>
-可以。注册 <code>api.aionxe.com</code> 后，可通过下方联系方式领取新用户测试体验金兑换码，直接在 Cursor、Claude Code、Cherry Studio 或网页游乐场实测多轮，满意后再按需充值。
+<summary><strong>1. 我该选 <code>aionxe.com</code> 还是 <code>api.aionxe.com</code>？</strong></summary>
+只想在网页里直接聊天、不折腾客户端和代码 → 选 <strong><code>aionxe.com</code></strong>（包月订阅，¥28.8/月起）；<br/>
+需要接 Cursor、Claude Code、Cherry Studio、代码 SDK、或想按量弹性付费 / 用多模态异步接口 → 选 <strong><code>api.aionxe.com</code></strong>（星澜算枢 API 网关）。
 </details>
 
 <details>
-<summary><strong>2. 为什么客户端配置好之后提示 404？</strong></summary>
-绝大多数情况是 Base URL 末尾的 <code>/v1</code> 多写或少写。OpenAI 兼容工具填 <code>https://api.aionxe.com/v1</code>；Claude Code 与 Gemini CLI 填 <code>https://api.aionxe.com</code>（不加 <code>/v1</code>）。
+<summary><strong>2. 两个平台的账号和额度是互通的吗？</strong></summary>
+它们是两款独立产品，计费模型不同（网页包月订阅 vs API 按量/按次计费），账号与额度各自独立管理，请根据使用场景对应入口登录。
 </details>
 
 <details>
-<summary><strong>3. 计费是否透明？会不会有隐藏扣费？</strong></summary>
-不会。所有模型分组单价均在 <a href="https://api.aionxe.com/pricing">模型广场</a> 公开展示（支持按量、按次与动态分档计费），每次请求的模型、Token 消耗与费用都会实时记录在控制台「使用日志」。
+<summary><strong>3. <code>aionxe.com</code> 的网页对话支持上传文件和图片吗？</strong></summary>
+根据当前页面说明，<code>aionxe.com</code> 网页订阅版目前暂不支持文件与图片附件；如需多模态或更灵活的客户端能力（如 Cherry Studio），建议使用 <code>api.aionxe.com</code>。
 </details>
 
 <details>
-<summary><strong>4. 团队或生产环境如何保证密钥安全？</strong></summary>
-建议按项目独立创建 <code>sk-</code> 令牌，并开启额度上限、模型白名单与 IP 白名单；账号层面支持 2FA（TOTP）与 Passkey 双重保护。
+<summary><strong>4. API 网关可以先免费测试再充值吗？</strong></summary>
+可以。注册 <code>api.aionxe.com</code> 后，联系下方客服即可领取测试体验金兑换码，满意后再按需充值。
 </details>
 
 ---
 
-## 延伸文档与新用户福利
+## 延伸文档与客服支持
 
-- 📘 [客户端与编程 CLI 配置全攻略](./QUICKSTART.md)（Cherry Studio、Cursor、Claude Code、Gemini CLI、ChatBox）
-- 🛠️ [常见报错与排障手册](./TROUBLESHOOTING.md)（`401` / `403` / `404` / `429` / `502`/`503`）
-- 🎁 **新用户专属福利 & 技术支持**：注册后联系客服可领**测试体验金兑换码**，并协助排查客户端接入问题。
-  - 官方联系页与二维码：[api.aionxe.com/guide#contact](https://api.aionxe.com/guide#contact)
-  - **微信**：`AIONXE_COM` ｜ **QQ**：`3543526085`
-  - **品牌检索词**：`星澜算枢` / `AionXeAPI指南` / `AionXeRelay`
+- 📘 **客户端与 CLI 配置全攻略**：[QUICKSTART.md](./QUICKSTART.md)（仅适用于 `api.aionxe.com`）
+- 🛠️ **常见 HTTP 报错与排障手册**：[TROUBLESHOOTING.md](./TROUBLESHOOTING.md)
+- 🌐 **官方入口**：
+  - 网页对话包月订阅：[aionxe.com](https://aionxe.com/?utm_source=github)
+  - API 网关控制台：[api.aionxe.com](https://api.aionxe.com/?utm_source=github)
+  - 星澜算枢简介与二维码：[api.aionxe.com/guide](https://api.aionxe.com/guide)
+  - 完整 API 文档：[api.aionxe.com/docs/](https://api.aionxe.com/docs/)
+  - 模型广场与实时价格：[api.aionxe.com/pricing](https://api.aionxe.com/pricing?utm_source=github)
+- 🎁 **新用户体验金 & 技术支持**：微信 `AIONXE_COM` ｜ QQ `3543526085`
+- **品牌检索词**：`星澜算枢` / `AionXeAPI指南` / `AionXeRelay`
